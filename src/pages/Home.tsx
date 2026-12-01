@@ -3,6 +3,7 @@ import { Navigation } from '@/components/Navigation';
 import { PageOverlay } from '@/components/PageOverlay';
 import { Hero } from '@/sections/Hero';
 import { About } from '@/sections/About';
+import { Campaign } from '@/sections/Campaign';
 import { Services } from '@/sections/Services';
 import { Portfolio } from '@/sections/Portfolio';
 import { Testimonials } from '@/sections/Testimonials';
@@ -25,6 +26,7 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <Campaign />
         <Services />
         <Portfolio />
         <Testimonials />

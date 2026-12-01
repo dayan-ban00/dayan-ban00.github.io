@@ -1,5 +1,5 @@
 // Site configuration
-// Content: Dayan Ban — Candidate for Chair, IEEE Kitchener-Waterloo
+// Content: Dayan Ban — Candidate for Chair, IEEE Kitchener-Waterloo Section
 
 export interface SiteConfig {
   language: string;
@@ -9,9 +9,9 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   language: "en",
-  title: "Dayan Ban — Candidate for Chair, IEEE Kitchener-Waterloo",
+  title: "Dayan Ban — Candidate for Chair, IEEE Kitchener-Waterloo Section",
   description:
-    "Dr. Dayan Ban is a Professor of Electrical and Computer Engineering at the University of Waterloo, an IEEE Senior Member since 2000, and a candidate for Chair of IEEE Kitchener-Waterloo. Learn about his research, service, and contributions to the community.",
+    "Dr. Dayan Ban is a Professor of Electrical and Computer Engineering at the University of Waterloo, an IEEE Senior Member since 2000, and a candidate for Chair of the IEEE Kitchener-Waterloo Section. Read his campaign statement, service record, and achievements.",
 };
 
 // Navigation configuration
@@ -31,6 +31,7 @@ export const navigationConfig: NavigationConfig = {
   logo: "Dayan Ban",
   links: [
     { label: "About", href: "#about" },
+    { label: "Campaign", href: "#campaign" },
     { label: "Service", href: "#services" },
     { label: "Achievements", href: "#portfolio" },
     { label: "Endorsements", href: "#testimonials" },
@@ -51,8 +52,8 @@ export const heroConfig: HeroConfig = {
   roles: [
     "Professor, University of Waterloo",
     "IEEE Senior Member since 2000",
-    "Photonics & Nanotechnology Researcher",
-    "Candidate for Chair, IEEE Kitchener-Waterloo",
+    "Ph.D., P.Eng., SMIEEE",
+    "Candidate for Chair, IEEE Kitchener-Waterloo Section",
   ],
   backgroundImage: "/images/hero-bg.jpg",
 };
@@ -80,14 +81,14 @@ export interface AboutConfig {
 export const aboutConfig: AboutConfig = {
   label: "About Me",
   description:
-    "I am a Professor of Electrical and Computer Engineering at the University of Waterloo and a proud IEEE member for over 25 years — joining as a student member in 2000 and now serving as a Senior Member. My research spans photonics, terahertz quantum devices, nanotechnology, and sustainable energy, and my group fabricated Canada's first terahertz quantum cascade laser. Beyond research, I have dedicated myself to education as a founding faculty member of Canada's first Nanotechnology Engineering program, and to our local community through more than fifteen years of volunteering in Waterloo Region. I am running for Chair of IEEE Kitchener-Waterloo to give back to the organization that has shaped my career — and to help it better serve every member, from students to seasoned professionals.",
+    "I am a tenured Professor in the Department of Electrical and Computer Engineering and a member of the Waterloo Institute for Nanotechnology at the University of Waterloo, where I also serve as Associate Director of the Centre for Intelligent Antenna and Radio Systems (CIARS). A Senior Member of the IEEE, I have served the Institute for over 25 years — as Associate Editor of the IEEE Canadian Journal of Electrical and Computer Engineering, as a committee member of the IEEE Technical Committee on Nano-optics, Nano-photonics and Nano-Optoelectronics (TC4), and as an invited speaker at IEEE venues from Ottawa to Vancouver. My path here ran through the University of Toronto (Ph.D. 2003), the National Research Council Canada, Nortel Networks, and MIT — and my research produced Canada's first terahertz quantum cascade laser and a world-record device highlighted by Nature Photonics. Now I am running for Chair of the IEEE Kitchener-Waterloo Section to give back to the organization that has shaped my career.",
   experienceValue: "25+",
   experienceLabel: "Years of IEEE\nMembership",
   stats: [
-    { value: "340", label: "Publications" },
+    { value: "340+", label: "Refereed Publications" },
     { value: "40", label: "h-index" },
     { value: "23", label: "Patents & Applications" },
-    { value: "$8.1M+", label: "Research Funding as PI" },
+    { value: "$8.5M+", label: "Research Funding as PI" },
   ],
   images: [
     { src: "/images/about-1.jpg", alt: "Dr. Dayan Ban" },
@@ -95,6 +96,46 @@ export const aboutConfig: AboutConfig = {
     { src: "/images/about-3.jpg", alt: "Engineering education" },
     { src: "/images/about-4.jpg", alt: "Community volunteering in Waterloo Region" },
   ],
+};
+
+// Campaign statement configuration
+export interface CampaignPriority {
+  title: string;
+  description: string;
+}
+
+export interface CampaignConfig {
+  label: string;
+  heading: string;
+  statement: string;
+  priorities: CampaignPriority[];
+  closing: string;
+}
+
+export const campaignConfig: CampaignConfig = {
+  label: "Campaign Statement",
+  heading: "My Priorities as Chair",
+  statement:
+    "If elected Chair of the IEEE Kitchener-Waterloo Section, my priorities are threefold — grow our membership, energize our technical programming, and leave the Section stronger than I found it.",
+  priorities: [
+    {
+      title: "Member Engagement & Growth",
+      description:
+        "Work with the University of Waterloo, Wilfrid Laurier University, and Conestoga College to revitalize student branch activities, support affinity groups and young professionals, and actively mentor members toward Senior Member and Fellow grade advancement — an area where my experience as an Associate Editor and long-time IEEE volunteer can directly help our members.",
+    },
+    {
+      title: "Vibrant Technical Programming",
+      description:
+        "Establish a regular series of distinguished lectures, industry site visits, and cross-Society seminars that showcase the region's strengths in photonics, communications, AI, and hardware, while strengthening our relationships with local technology companies to bring practitioner perspectives into Section events.",
+    },
+    {
+      title: "Organizational Excellence & Succession",
+      description:
+        "Maintain transparent, well-documented Section operations, build a strong executive team with clear responsibilities, and develop the next generation of Section leaders so that the Section's momentum continues beyond any single term.",
+    },
+  ],
+  closing:
+    "I am committed to making the Kitchener-Waterloo Section a model of active, inclusive, and well-governed IEEE local presence.",
 };
 
 // Services section configuration
@@ -117,9 +158,9 @@ export const servicesConfig: ServicesConfig = {
   services: [
     {
       iconName: "Award",
-      title: "IEEE & Professional Service",
+      title: "IEEE Service & Engagement",
       description:
-        "IEEE Senior Member (member since 2000, #41466758). Associate Editor of the IEEE Canadian Journal of Electrical and Computer Engineering, member of the IEEE Canada award committee, and committee member of IEEE TC4 on Nano-optics, Nano-photonics and Nano-Optoelectronics since 2013.",
+        "IEEE Senior Member (#41466758, member since 2000). Associate Editor of the IEEE Canadian Journal of Electrical and Computer Engineering (2022–present), committee member of the IEEE TC4 on Nano-optics, Nano-photonics and Nano-Optoelectronics since 2013, Technical Program Committee member of IEEE IEMCON 2019, and invited speaker at IEEE venues including the Antennas and Photonics Chapter (Ottawa 2013), IEEE 3M-Nano 2025, and IEEE IFETC 2025 — with extensive publications across IEEE journals.",
       image: "/images/service-1.jpg",
     },
     {
@@ -211,9 +252,9 @@ export const portfolioConfig: PortfolioConfig = {
   ],
   cta: {
     label: "Election 2026",
-    heading: "Learn more about my vision for IEEE Kitchener-Waterloo",
-    linkText: "Get in Touch",
-    linkHref: "#contact",
+    heading: "Read my priorities for the IEEE Kitchener-Waterloo Section",
+    linkText: "View Campaign Statement",
+    linkHref: "#campaign",
   },
   viewAllLabel: "View Full CV",
 };
@@ -272,9 +313,9 @@ export interface CTAConfig {
 
 export const ctaConfig: CTAConfig = {
   tags: ["IEEE Senior Member", "Professor, UWaterloo", "P.Eng., Ontario"],
-  heading: "Let's Build a Stronger IEEE Kitchener-Waterloo Together",
+  heading: "Let's Build a Stronger IEEE Kitchener-Waterloo Section Together",
   description:
-    "The election is days away. Whether you are a student member, a young professional, or a longtime volunteer, I would love to hear what you want from our chapter — and I would be honoured to earn your vote.",
+    "The election is days away. Whether you are a student member, a young professional, or a longtime volunteer, I would love to hear what you want from our Section — and I would be honoured to earn your vote.",
   buttonText: "Email Me",
   buttonHref: "mailto:dban@uwaterloo.ca",
   email: "dban@uwaterloo.ca",
@@ -309,12 +350,13 @@ export interface FooterConfig {
 export const footerConfig: FooterConfig = {
   logo: "Dayan Ban",
   description:
-    "Professor of Electrical and Computer Engineering at the University of Waterloo, IEEE Senior Member, and candidate for Chair of IEEE Kitchener-Waterloo.",
+    "Professor of Electrical and Computer Engineering at the University of Waterloo, IEEE Senior Member, and candidate for Chair of the IEEE Kitchener-Waterloo Section.",
   columns: [
     {
       title: "Navigate",
       links: [
         { label: "About", href: "#about" },
+        { label: "Campaign", href: "#campaign" },
         { label: "Service", href: "#services" },
         { label: "Achievements", href: "#portfolio" },
         { label: "Endorsements", href: "#testimonials" },
@@ -325,6 +367,10 @@ export const footerConfig: FooterConfig = {
       title: "Connect",
       links: [
         { label: "Email", href: "mailto:dban@uwaterloo.ca" },
+        {
+          label: "Google Scholar",
+          href: "https://scholar.google.com/citations?user=pI0WdPEAAAAJ&hl=en",
+        },
         { label: "GitHub", href: "https://github.com/dayan-ban00" },
         {
           label: "University of Waterloo",
@@ -335,6 +381,11 @@ export const footerConfig: FooterConfig = {
   ],
   socialLinks: [
     { iconName: "Mail", href: "mailto:dban@uwaterloo.ca", label: "Email" },
+    {
+      iconName: "GraduationCap",
+      href: "https://scholar.google.com/citations?user=pI0WdPEAAAAJ&hl=en",
+      label: "Google Scholar",
+    },
     { iconName: "Github", href: "https://github.com/dayan-ban00", label: "GitHub" },
   ],
   newsletterHeading: "",
@@ -342,5 +393,5 @@ export const footerConfig: FooterConfig = {
   newsletterButtonText: "",
   newsletterPlaceholder: "",
   copyright: "© 2026 Dayan Ban. All rights reserved.",
-  credit: "Candidate for Chair, IEEE Kitchener-Waterloo",
+  credit: "Candidate for Chair, IEEE Kitchener-Waterloo Section",
 };
